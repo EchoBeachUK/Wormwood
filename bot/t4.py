@@ -1,0 +1,7 @@
+while b.px<150: b.run(1,'P')
+while b.prow>3: b.run(1,'Q')
+for i in range(14): b.run(5,'Q')
+P.settle()
+b.run(1,shot='/root/work/shots/t4_a')
+while b.room==19: b.run(1,'P')
+for i in range(5): b.run(1,shot='/root/work/shots/t4_b%d'%i)
