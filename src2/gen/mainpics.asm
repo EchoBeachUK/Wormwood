@@ -1,0 +1,12 @@
+; generated: pictures kept in main memory
+pic_bhatch: incbin "gen/pic_bhatch.zx0"
+pic_office: incbin "gen/pic_office.zx0"
+pic_hall: incbin "gen/pic_hall.zx0"
+pic_sp4: incbin "gen/pic_sp4.zx0"
+pic_bcloak: incbin "gen/pic_bcloak.zx0"
+pic_bloo: incbin "gen/pic_bloo.zx0"
+pic_blockers: incbin "gen/pic_blockers.zx0"
+pic_bholes: incbin "gen/pic_bholes.zx0"
+pic_bdspace2: incbin "gen/pic_bdspace2.zx0"
+pic_bdbase2: incbin "gen/pic_bdbase2.zx0"
+pic_cab: incbin "gen/pic_cab.zx0"
